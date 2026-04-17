@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-bg: 248 244 238;
+  --color-surface: 255 255 255;
+  --color-surface-alt: 239 233 224;
+  --color-text: 20 18 16;
+  --color-muted: 94 88 79;
+  --color-faint: 148 141 132;
+  --color-line: 20 18 16;
+  --color-accent: 138 102 52;
+  --color-accent-soft: 138 102 52;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --color-bg: 15 14 12;
+  --color-surface: 22 20 17;
+  --color-surface-alt: 28 25 20;
+  --color-text: 244 239 230;
+  --color-muted: 177 168 153;
+  --color-faint: 123 115 104;
+  --color-line: 244 239 230;
+  --color-accent: 197 154 99;
+  --color-accent-soft: 197 154 99;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-bg font-sans text-text antialiased;
+  letter-spacing: 0.005em;
+  text-rendering: optimizeLegibility;
+  background-image: radial-gradient(circle at top, rgba(184, 147, 90, 0.12), transparent 38%), radial-gradient(circle at 80% 10%, rgba(17, 17, 16, 0.04), transparent 22%);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: #fffaf3;
+}
+
+main {
+  position: relative;
+  z-index: 0;
+}
+
+section {
+  scroll-margin-top: 6rem;
+}
+
+.container-grid {
+  @apply mx-auto w-full max-w-page px-5 sm:px-6 lg:px-8;
+}
+
+.section-shell {
+  @apply py-20 sm:py-24 lg:py-28;
+}
+
+.glass-panel {
+  @apply border border-line/85 bg-surface shadow-soft backdrop-blur-xl;
+}
+
+.fine-line {
+  background: linear-gradient(to right, transparent, var(--color-line), transparent);
+}
+
+.prose-reset {
+  @apply text-[1.04rem] leading-[1.88] text-muted;
+}
+
+.prose-reset h2 {
+  @apply mt-12 mb-4 font-display text-3xl font-medium tracking-tight text-text sm:text-4xl;
+}
+
+.prose-reset h3 {
+  @apply mt-8 mb-3 font-display text-2xl font-medium tracking-tight text-text;
+}
+
+.prose-reset p + p {
+  @apply mt-5;
+}
+
+.prose-reset ul {
+  @apply my-6 space-y-3 pl-5;
+}
+
+.prose-reset li {
+  @apply pl-2;
+}
+
+.prose-reset a {
+  @apply text-text underline decoration-accent underline-offset-4 transition hover:text-accent;
+}
+
+.prose-reset strong {
+  @apply font-semibold text-text;
+}
+
+.prose-reset blockquote {
+  @apply my-8 border-l-2 border-accent pl-6 italic text-text;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
