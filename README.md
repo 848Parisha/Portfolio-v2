@@ -1,10 +1,15 @@
 # Portfolio v2
 
-A modern, static-exported Next.js portfolio site for Parisha, focused on product thinking, case studies, and clean presentation.
+Professional personal portfolio for Parisha, built with Next.js App Router and deployed as a static site on AWS.
 
-## Overview
+## Live Website
 
-This project is built with Next.js App Router and is configured for static export so it can be hosted on low-cost/static infrastructure such as Amazon S3 + CloudFront.
+- Production (CloudFront): https://d24unfxp2xb0o.cloudfront.net
+- Static origin (S3 website): http://parisha-portfolio-site-20260417-61282.s3-website.ap-south-1.amazonaws.com
+
+## Repository Summary
+
+This project presents a modern portfolio experience with a strong focus on product thinking, case studies, performance, and clean visual structure. The architecture is static-first for reliability and low hosting cost.
 
 ## Tech Stack
 
@@ -21,6 +26,7 @@ This project is built with Next.js App Router and is configured for static expor
 - Markdown-based case studies for easy content updates
 - Theme toggle support
 - Static deployment workflow for AWS free-tier hosting
+- CDN-ready hosting with S3 + CloudFront
 
 ## Project Structure
 
@@ -48,6 +54,13 @@ npm run dev
 ```
 
 Open http://localhost:3000
+
+## Production-Ready Standards
+
+- Static export enabled for deterministic builds
+- Cache-control strategy for fast repeat visits and safe content refresh
+- No runtime server dependency for production delivery
+- Clean content pipeline for case-study publishing
 
 ## Production Build
 
@@ -90,6 +103,7 @@ Detailed deployment docs:
 
 - [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)
 - [DEPLOY_AWS_FREE_TIER.md](DEPLOY_AWS_FREE_TIER.md)
+- [PROJECT_REPORT.md](PROJECT_REPORT.md)
 
 ## Security and Cost Notes
 
@@ -103,3 +117,10 @@ Parisha
 
 - Email: parisha8888@gmail.com
 - LinkedIn: https://www.linkedin.com/in/parishasharma93/
+
+## Documentation Index
+
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
+- [docs/CONTENT_MANAGEMENT.md](docs/CONTENT_MANAGEMENT.md)
+- [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md)
